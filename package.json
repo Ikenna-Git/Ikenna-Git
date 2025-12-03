@@ -1,0 +1,21 @@
+{
+  "name": "dreamport-crm",
+  "version": "1.0.0",
+  "description": "Lightweight CRM platform inspired by Dreamport's workflows.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": ["crm", "dreamport", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
